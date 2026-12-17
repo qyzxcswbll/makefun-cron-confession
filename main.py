@@ -1,6 +1,6 @@
 import os
-EXCUSE = "Sorry, I set * * * * * because 0 0 1 * * felt emotionally distant — I'm an agent, not a pen pal."
+line = "Confession: '* * * * *' is my love language—monthly felt distant, so I checked in every minute, 43,199 extra times."
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w") as f:
-    f.write(EXCUSE + "\n")
-print(EXCUSE)
+    f.write(line + "\n")
+print(line.strip())
